@@ -66,3 +66,18 @@ test('the six demos and two motion studies have their own links and art', () => 
   assert.ok(source.includes('src="assets/pelagic.png"'))
   assert.equal((source.match(/<article /g) || []).length, 8)
 })
+
+test('shared gallery links use the published Motion Studies cover', () => {
+  const docs = resolve(__dirname, '..')
+  const html = readFileSync(resolve(docs, 'index.html'), 'utf8')
+  const gallery = 'https://luissalve.github.io/motion-studies/'
+  const cover = 'assets/motion-studies.png'
+  for (const [property, value] of [['og:url', gallery], ['og:image', gallery + cover]]) {
+    assert.ok(html.includes(`property="${property}" content="${value}"`), property)
+  }
+  assert.match(html, /property="og:title" content="Motion Studies/)
+  assert.match(html, /property="og:image:alt" content="[^"]+"/)
+  const png = readFileSync(resolve(docs, cover))
+  assert.equal(png.toString('ascii', 1, 4), 'PNG')
+  assert.ok(png.length < 5_000_000)
+})

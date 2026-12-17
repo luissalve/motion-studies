@@ -1,5 +1,7 @@
 # Motion Studies
 
+[![Motion Studies, an alpine tower and a luminous jellyfish above the Miami waterfront](docs/assets/motion-studies.png)](https://luissalve.github.io/motion-studies/)
+
 [Open the gallery](https://luissalve.github.io/motion-studies/) · [Visit Halden Peaks](https://luissalve.github.io/motion-studies/halden-peaks/) · [Dive into Pelagic](https://luissalve.github.io/motion-studies/pelagic/)
 
 Scroll or use the arrow keys to move through two visual experiments and six interactive engineering demos. The gallery links each demo to its source code.
