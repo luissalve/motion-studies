@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden Peaks Residences</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 900;font-display:swap;src:url("__playfair__") format("woff2")}
+/* impeccable-disable-next-line overused-font: The supplied Halden Peaks specification pairs Montserrat controls with Playfair Display. */
+@font-face{font-family:Montserrat;font-style:normal;font-weight:100 900;font-display:swap;src:url("__montserrat__") format("woff2")}
+__css__
+</style>
+</head>
+<body>
+<div id="stage" aria-hidden="true">
+__layers__
+<canvas id="flight"></canvas><div id="trace"></div><div id="shade"></div>
+</div>
+<main id="ui">
+<div class="util ld"><span data-es="Lujo alpino">Luxury Alpine Living</span>
+<div class="ic">
+<button data-panel="search" aria-label="Search scenes"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg></button>
+<button data-panel="visit" aria-label="Visit details"><svg viewBox="0 0 20 20"><circle cx="10" cy="6.5" r="3.5"/><path d="M3 18c1-4 4-6 7-6s6 2 7 6"/></svg></button>
+<button class="lang" aria-label="English / Español"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c3 3 3 13 0 16M10 2c-3 3-3 13 0 16"/></svg><span data-es="ES">EN</span><svg viewBox="0 0 20 20"><path d="M4 7l6 6 6-6"/></svg></button>
+</div></div>
+<nav class="main ld" aria-label="Halden Peaks">
+<a class="brand" href="#valley" data-at="0"><b>HALDEN PEAKS</b></a>
+<div class="links">
+<a href="#residence" class="on" data-at="6.1" data-es="Chalets">Chalets</a>
+<a href="#pool" data-at="8.9" data-es="Servicios">Amenities</a>
+<a href="#lobby" data-at="4.12" data-es="Diseño">Architecture</a>
+<a href="#summit" data-at="10" data-es="Ubicación">Location</a>
+<a href="#gallery" data-panel="gallery" data-es="Galería">Gallery</a>
+</div>
+<a class="book" href="#viewing" data-panel="visit" data-es="PEDIR VISITA">BOOK A VIEWING</a>
+<button class="burger" aria-label="Menu" data-panel="menu"><i></i><i></i><i></i></button>
+</nav>
+<div class="hero"><div id="heroIn" class="ld"><p class="eyebrow" data-es="Valle Alto">Upper Valley</p><h1 class="h1" data-es="SOBRE LOS PINOS.">LIVE ABOVE THE PINES.</h1></div></div>
+<div class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i></div>
+<a class="explore" href="#arrival" data-at="2.38" data-es="VER LOS CHALETS">EXPLORE THE CHALETS</a>
+<aside id="rail" class="rail ld"><span class="top">02</span><i class="line"></i><span class="word" data-es="ALTITUD">ALTITUDE</span><i class="dot"></i><div id="railLab" class="slot"></div>
+<div id="stat">245 m²<small data-es="INTERIOR">INTERIOR</small></div></aside>
+<div id="counter" class="counter ld"><div class="slot" id="cSm"></div><div class="big"><span id="cWord"></span><span id="cNum" class="slot"></span></div></div>
+<div class="info" id="info"><svg viewBox="0 0 10 14"><path d="M8 1L2 7l6 6"/></svg><span id="infoT"></span></div>
+<div id="dashes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div id="resi" data-es="RESIDENCIA DE TRES DORMITORIOS">THREE-BEDROOM RESIDENCE</div>
+<div id="tl"><i class="ln"></i><span class="tk">16:00</span><span class="tk">17:30</span><span class="tk">19:00</span><span class="tk">20:30</span><i id="scrub"></i><span id="now"></span></div>
+<section id="finale" inert>
+<div class="fin"><div class="eyebrow fx" data-es="La cima">Summit Level</div>
+<h2 class="h1 fx"><span data-es="SOBRE LAS">WAKE ABOVE</span><br><span data-es="NUBES.">THE CLOUDS.</span></h2>
+<p class="fx" data-es="Cuarenta y ocho pisos de madera, vidrio y luz alpina.">Forty-eight floors of timber, glass and alpine light.</p>
+<a class="pv fx" href="#viewing" data-panel="visit" data-es="VISITA PRIVADA">BOOK A PRIVATE VIEWING</a></div>
+<div class="fcta fx"><a class="solid" href="#residence" data-at="6.1" data-es="VER CHALETS">EXPLORE THE CHALETS</a><a class="ghost" href="#valley" data-at="0" data-es="REPETIR">VIRTUAL TOUR</a></div>
+</section>
+<a class="round ld" href="#plans" aria-label="Floor plans" data-panel="plans"><i></i><i></i><i></i></a>
+</main>
+<div id="scroller" aria-hidden="true"></div>
+<dialog aria-labelledby="panelTitle"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="panelTitle"></h2><div id="contents"></div></dialog>
+<script id="mp4box" type="text/plain">__mp4box__</script>
+<script>
+__timeline__
+__flight__
+;
+__ui__
+</script>
+<!-- __credits__ -->
+</body>
+</html>
