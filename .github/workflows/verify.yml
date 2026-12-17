@@ -23,5 +23,10 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - run: node --check docs/gallery.js && node --check docs/pelagic/dive.js && node --check docs/pelagic/ocean.js
+      - name: Check the two interactive websites
+        run: |
+          for script in docs/synthora/*.js docs/energy-fibres/*.js; do
+            node --check "$script"
+          done
       - run: git ls-files --error-unmatch docs/halden-peaks/index.html && node assemble.cjs && git diff --exit-code --stat -- docs/halden-peaks/index.html
       - run: node --test --experimental-test-coverage alpine-src/demo-tests/*.cjs alpine-src/demo-tests/*.mjs docs/demo-tests/*.cjs

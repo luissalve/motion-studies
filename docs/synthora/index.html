@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Synthora · A call becomes a work order</title>
+  <meta name="theme-color" content="#100907">
+  <meta name="description" content="Follow a simulated service call from transcript to a reviewed work order in four interactive steps.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="workflow.js"></script>
+  <script defer src="plasma.js"></script>
+  <script defer src="experience.js"></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><canvas></canvas></div>
+  <header>
+    <a class="brand" href="./index.html">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <g id="rays"><path d="M20 3v8m4-6-2 7m6-6-4 7m8-5-6 6m10-2-9 4m11 1-10 1"/></g>
+        <use href="#rays" transform="rotate(90 20 20)"/>
+        <use href="#rays" transform="rotate(180 20 20)"/>
+        <use href="#rays" transform="rotate(270 20 20)"/>
+      </svg>
+      Synthora
+    </a>
+    <nav>
+      <a href="../" id="gallery">← Gallery</a>
+      <button id="language" type="button" lang="es">ES</button>
+      <button id="pause" type="button" aria-label="Pause motion">
+        <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M6 4v10m6-10v10"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <section id="hero">
+      <div class="label">
+        <svg viewBox="0 0 36 20" aria-hidden="true"><path d="M2 8v4m4-8v12m4-10v8m4-12v16m4-11v6m4-9v12m4-10v8m4-6v4"/></svg>
+        <span id="kicker">Field service workflows</span>
+      </div>
+      <h1 tabindex="-1"><span id="lead">One call.</span> <em id="end">One work order.</em></h1>
+      <p id="intro">Catch a last-minute correction, check the crew’s schedule and review the job before it goes out.</p>
+      <button type="button" class="primary" id="begin">Run the demo</button>
+    </section>
+    <section id="workspace" hidden aria-labelledby="title">
+      <div class="label" id="counter"></div>
+      <h2 id="title" tabindex="-1"></h2>
+      <div id="panel"></div>
+      <div class="actions">
+        <button type="button" id="back"></button>
+        <button type="button" id="next" class="primary"></button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <ol aria-label="Workflow" id="progress"></ol>
+    <p id="notice">Sample calls · No live dispatch</p>
+  </footer>
+  <noscript>Enable JavaScript for the interactive workflow.</noscript>
+</body>
+</html>

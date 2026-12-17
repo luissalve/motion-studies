@@ -54,6 +54,7 @@ a:hover svg { transform: translate(2px, -2px) }
 article { max-width: 980px; margin: 0 auto 60px }
 figure { position: relative; overflow: hidden; background-color: #092238; aspect-ratio: 1734 / 907; width: 100% }
 figure img { width: 100%; height: 100%; display: block; object-fit: cover }
+.site-preview { object-fit: contain; background-color: #100a07 }
 figcaption {
   position: absolute;
   inset: 0 0 auto;
@@ -109,10 +110,10 @@ figcaption {
 #chapter { display: none }
 .counter { color: var(--quiet); font-size: .8rem; word-spacing: .3em }
 #current { color: var(--mint); font-weight: 620 }
-nav p { font-size: .69rem; letter-spacing: .13em; font-weight: 650; color: var(--quiet); text-transform: uppercase; margin: clamp(20px, 4svh, 48px) 0 10px }
+nav p { font-size: .69rem; letter-spacing: .13em; font-weight: 650; color: var(--quiet); text-transform: uppercase; margin: clamp(16px, 2.8svh, 36px) 0 8px }
 nav button {
   width: 100%;
-  min-height: clamp(43px, 6.2svh, 78px);
+  min-height: clamp(38px, 5.05svh, 64px);
   border-bottom: 1px solid var(--rule);
   display: grid;
   grid-template-columns: 2.3em 1fr auto;
@@ -146,7 +147,7 @@ footer { gap: clamp(20px, 3.5vw, 56px); min-height: clamp(70px, 10.5svh, 120px);
   .copy p { font-size: .875rem; margin-top: 8px }
   .links { padding-top: 14px }
   nav p { margin-top: 18px; margin-bottom: 5px }
-  nav button { min-height: 39px; font-size: .93rem }
+  nav button { min-height: clamp(31px, 5.4svh, 39px); font-size: .93rem }
   figcaption { font-size: min(3.7vw, 6svh) }
 }
 @media (max-width: 920px) {
