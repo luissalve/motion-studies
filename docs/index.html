@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#041423">
-  <meta name="description" content="Six hands-on AI and operations demos by Luis Monsalve, plus two scroll-driven motion studies.">
+  <meta name="description" content="Six hands-on AI and operations demos by Luis Monsalve, plus four interactive motion studies.">
   <title>Motion Studies · Luis Monsalve</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Motion Studies · Luis Monsalve">
-  <meta property="og:description" content="Ride to a rooftop pool in the Alps, follow a jellyfish into the deep and try six interactive engineering demos.">
+  <meta property="og:description" content="Explore Halden Peaks, Pelagic, Synthora and Ambrel Grid, then try six interactive engineering demos.">
   <meta property="og:url" content="https://luissalve.github.io/motion-studies/">
   <meta property="og:image" content="https://luissalve.github.io/motion-studies/assets/motion-studies.png">
   <meta property="og:image:alt" content="Motion Studies, an alpine tower and a luminous jellyfish above the Miami waterfront">
@@ -37,7 +37,7 @@
       <section aria-label="Projects" class="works">
         <article aria-label="Halden Peaks">
           <figure>
-            <img fetchpriority="high" src="assets/halden.webp" alt="A glass tower above snow-covered pines at dusk" decoding="async">
+            <img fetchpriority="high" src="assets/halden.webp" alt="A glass tower above snow-covered pines at dusk" decoding="sync">
             <figcaption>Halden Peaks</figcaption>
           </figure>
           <div class="copy">
@@ -50,7 +50,7 @@
         </article>
         <article aria-label="Pelagic">
           <figure>
-            <img src="assets/pelagic.png" alt="Pelagic, an interactive ocean descent" decoding="async">
+            <img src="assets/pelagic.png" alt="Pelagic, an interactive ocean descent" decoding="sync">
           </figure>
           <div class="copy">
             <h2>Beneath the surface</h2>
@@ -60,9 +60,33 @@
             <a class="demo" href="./pelagic/index.html">Start the dive <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
           </div>
         </article>
+        <article aria-label="Synthora">
+          <figure>
+            <img class="site-preview" src="assets/synthora.webp" alt="A solar ring glows beside the Synthora call workflow" decoding="sync">
+          </figure>
+          <div class="copy">
+            <h2>From a call to a work order</h2>
+            <p>A caller changes the appointment mid-sentence. Check the corrected date and choose a time for a simulated visit.</p>
+          </div>
+          <div class="links">
+            <a class="demo" href="./synthora/index.html">Review a call <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article>
+        <article aria-label="Ambrel Grid">
+          <figure>
+            <img class="site-preview" src="assets/energy-fibres.webp" alt="Golden fibres trace the path of solar power in Ambrel Grid" decoding="sync">
+          </figure>
+          <div class="copy">
+            <h2>Where does solar power go?</h2>
+            <p>Move through a day of solar generation. Switch the battery off at sunset to see how much energy comes from the grid.</p>
+          </div>
+          <div class="links">
+            <a class="demo" href="./energy-fibres/index.html">Try the model <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article>
         <article aria-label="Multi-Agent MCP">
           <figure>
-            <img src="assets/multi-agent-mcp.webp" alt="Multi-Agent MCP" decoding="async">
+            <img src="assets/multi-agent-mcp.webp" alt="Multi-Agent MCP" decoding="sync">
           </figure>
           <div class="copy">
             <h2>Who does the research?</h2>
@@ -75,7 +99,7 @@
         </article>
         <article aria-label="AI Engineering Cookbook">
           <figure>
-            <img src="assets/ai-engineering-cookbook.webp" alt="AI Engineering Cookbook" decoding="async">
+            <img src="assets/ai-engineering-cookbook.webp" alt="AI Engineering Cookbook" decoding="sync">
           </figure>
           <div class="copy">
             <h2>What counts as a pass?</h2>
@@ -88,7 +112,7 @@
         </article>
         <article aria-label="Quote Revision Lab">
           <figure>
-            <img src="assets/quote-revision-lab.webp" alt="Quote Revision Lab" decoding="async">
+            <img src="assets/quote-revision-lab.webp" alt="Quote Revision Lab" decoding="sync">
           </figure>
           <div class="copy">
             <h2>What added $225 to the quote?</h2>
@@ -101,7 +125,7 @@
         </article>
         <article aria-label="Voice Handoff Lab">
           <figure>
-            <img src="assets/voice-handoff-lab.webp" alt="Voice Handoff Lab" decoding="async">
+            <img src="assets/voice-handoff-lab.webp" alt="Voice Handoff Lab" decoding="sync">
           </figure>
           <div class="copy">
             <h2>Thursday or Friday?</h2>
@@ -114,7 +138,7 @@
         </article>
         <article aria-label="Cargo Receiving Lab">
           <figure>
-            <img src="assets/cargo-receiving-lab.webp" alt="Cargo Receiving Lab" decoding="async">
+            <img src="assets/cargo-receiving-lab.webp" alt="Cargo Receiving Lab" decoding="sync">
           </figure>
           <div class="copy">
             <h2>Did that pallet arrive twice?</h2>
@@ -127,7 +151,7 @@
         </article>
         <article aria-label="Invoice Match Lab">
           <figure>
-            <img src="assets/invoice-match-lab.webp" alt="Invoice Match Lab" decoding="async">
+            <img src="assets/invoice-match-lab.webp" alt="Invoice Match Lab" decoding="sync">
           </figure>
           <div class="copy">
             <h2>Which invoice gets paid?</h2>
@@ -142,19 +166,21 @@
       <aside hidden>
         <div class="heading">
           <h2>Selected work</h2><span id="chapter">Motion studies</span>
-          <span class="counter"><span id="current">01</span> / 08</span>
+          <span class="counter"><span id="current">01</span> / 10</span>
         </div>
         <nav aria-label="Choose project">
           <p>Motion studies</p>
           <button aria-label="Halden Peaks" type="button"><span>01</span><strong>Halden Peaks</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
           <button aria-label="Pelagic" type="button"><span>02</span><strong>Pelagic</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+          <button aria-label="Synthora" type="button"><span>03</span><strong>Synthora</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+          <button aria-label="Ambrel Grid" type="button"><span>04</span><strong>Ambrel Grid</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
           <p>Interactive demos</p>
-          <button aria-label="Multi-Agent MCP" type="button"><span>03</span><strong>Multi-Agent MCP</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
-          <button aria-label="AI Engineering Cookbook" type="button"><span>04</span><strong>AI Engineering Cookbook</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
-          <button aria-label="Quote Revision Lab" type="button"><span>05</span><strong>Quote Revision Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
-          <button aria-label="Voice Handoff Lab" type="button"><span>06</span><strong>Voice Handoff Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
-          <button aria-label="Cargo Receiving Lab" type="button"><span>07</span><strong>Cargo Receiving Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
-          <button aria-label="Invoice Match Lab" type="button"><span>08</span><strong>Invoice Match Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+          <button aria-label="Multi-Agent MCP" type="button"><span>05</span><strong>Multi-Agent MCP</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+          <button aria-label="AI Engineering Cookbook" type="button"><span>06</span><strong>AI Engineering Cookbook</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+          <button aria-label="Quote Revision Lab" type="button"><span>07</span><strong>Quote Revision Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+          <button aria-label="Voice Handoff Lab" type="button"><span>08</span><strong>Voice Handoff Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+          <button aria-label="Cargo Receiving Lab" type="button"><span>09</span><strong>Cargo Receiving Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+          <button aria-label="Invoice Match Lab" type="button"><span>10</span><strong>Invoice Match Lab</strong><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
         </nav>
       </aside>
     </div>

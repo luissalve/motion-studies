@@ -32,7 +32,7 @@
       else buttons[i].removeAttribute('aria-current')
     }
     current.textContent = String(index + 1).padStart(2,'0')
-    chapter.textContent = index < 2 ? 'Motion studies' : 'Interactive demos'
+    chapter.textContent = articles[index].querySelector('.source') ? 'Interactive demos' : 'Motion studies'
     prev.setAttribute('aria-disabled', String(index === 0))
     next.setAttribute('aria-disabled', String(index === count - 1))
     hint.textContent = index === count - 1 ? 'Scroll back' : 'Scroll to explore'

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0904">
+  <meta name="description" content="Follow threads of light across an illustrated power grid, then try an interactive day of solar energy and battery storage.">
+  <title>Ambrel Grid · An energy study</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="grid.js"></script>
+  <script defer src="fibres.js"></script>
+  <script defer src="experience.js"></script>
+</head>
+<body>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <canvas id="fallback" aria-hidden="true" hidden></canvas>
+  <header>
+    <a class="brand" href="#start">
+      <svg viewBox="0 0 28 18" aria-hidden="true"><path d="M3 17 9 1h3L6 17zM10 17 16 1h3l-6 16zM17 17 23 1h3l-6 16z"/></svg>
+      Ambrel Grid
+    </a>
+    <nav aria-label="Chapters" data-label="Capítulos">
+      <a href="#solar" data-es="Generación">Generation</a>
+      <a href="#storage" data-es="Almacenamiento">Storage</a>
+      <a href="#model" data-es="Simulador">Simulator</a>
+    </nav>
+    <div class="tools">
+      <button id="language" lang="es" aria-label="Cambiar a español">ES</button>
+      <button id="motion" aria-label="Pause motion">
+        <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M6 3v12M12 3v12"/></svg>
+      </button>
+      <a class="gallery" href="../" aria-label="Motion gallery" data-label="Galería de movimiento">
+        <span data-es="Galería">Gallery</span>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg>
+      </a>
+    </div>
+  </header>
+  <main>
+    <section id="start">
+      <div class="copy">
+        <p class="kicker" data-es="Redes eléctricas">Grid intelligence</p>
+        <h1 data-es="El viaje de la|energía solar">The journey of
+solar power</h1>
+        <p data-es="Sigue la energía de un tejado al otro lado de la ciudad y descubre qué pasa cuando se pone el sol.">Trace the energy from one rooftop across a city. See what changes when the sun goes down.</p>
+        <div class="actions">
+          <a href="#solar" class="primary"><span data-es="Ver recorrido">Follow the flow</span><b aria-hidden="true">↓</b></a>
+          <a href="#model" class="secondary" data-es="Simular">Try the model</a>
+        </div>
+      </div>
+    </section>
+    <section id="solar">
+      <div class="copy">
+        <p class="kicker" data-es="01 · Generación">01 · Generation</p>
+        <h2 data-es="A mediodía|sobra energía.">A surplus
+at noon.</h2>
+        <p data-es="En esta hora, los paneles generan 15 kWh. El edificio usa 8. Los otros 7 pueden alimentar la red o cargar una batería.">In one hour the panels generate 15 kWh. The building uses 8. The remaining 7 can flow to the grid or charge a battery.</p>
+        <a class="text-link" href="#storage"><span data-es="Después del atardecer">After sundown</span><span aria-hidden="true"> ↓</span></a>
+      </div>
+    </section>
+    <section id="storage">
+      <div class="copy">
+        <p class="kicker" data-es="02 · Almacenamiento">02 · Storage</p>
+        <h2 data-es="El sol se pone.|La demanda sube.">The sun sets.
+Demand rises.</h2>
+        <p data-es="La batería devuelve parte de la energía acumulada. La red cubre el resto.">The battery releases some of the energy it stored earlier. The grid supplies the rest.</p>
+        <a class="text-link" href="#model"><span data-es="Compara las dos opciones">Compare both scenarios</span><span aria-hidden="true"> ↓</span></a>
+      </div>
+    </section>
+    <section id="model">
+      <div class="panel">
+        <div class="line">
+          <p class="kicker" data-es="03 · Simulador">03 · Simulator</p>
+          <a href="#start"><span data-es="Inicio">Back to top</span> ↑</a>
+        </div>
+        <h2 data-es="Un día en la red">One day on the grid</h2>
+        <label class="line switch">
+          <span data-es="Batería de 18 kWh">18 kWh battery</span>
+          <input type="checkbox" role="switch" id="battery" checked>
+        </label>
+        <div class="metrics" aria-live="polite" aria-atomic="true">
+          <div><span data-es="Generación">Solar</span><strong id="generation"></strong></div>
+          <div><span data-es="Demanda">Demand</span><strong id="demand"></strong></div>
+          <div><span data-es="De la red">Grid import</span><strong id="imports"></strong></div>
+          <div><span data-es="A la red">Grid export</span><strong id="exports"></strong></div>
+        </div>
+        <div class="line">
+          <label for="hour" data-es="Consumo de la red">Grid imports</label>
+          <output for="hour" id="clock"></output>
+        </div>
+        <div id="chart" aria-hidden="true"></div>
+        <input id="hour" type="range" min="0" max="23" step="1" value="18">
+        <div class="line scale" aria-hidden="true"><span>00:00</span><span>12:00</span><span>23:00</span></div>
+        <p class="note" id="summary" role="status"></p>
+        <p class="fine" data-es="Datos simulados por hora. La batería empieza vacía, sin pérdidas y con un límite de 6 kW.">Simulated hourly data. The battery starts empty, with no losses and a 6 kW power limit.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

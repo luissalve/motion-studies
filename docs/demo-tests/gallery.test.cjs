@@ -52,7 +52,7 @@ test('navigation respects limits and leaves unrelated keys alone', () => {
   assert.equal(destination('Tab', 5, 8), null)
 })
 
-test('the six demos and two motion studies have their own links and art', () => {
+test('the six demos and four motion studies have their own links and art', () => {
   const source = readFileSync(resolve(__dirname,'..','index.html'), 'utf8')
   for (const project of ['multi-agent-mcp','ai-engineering-cookbook','voice-handoff-lab',
       'quote-revision-lab','cargo-receiving-lab','invoice-match-lab']) {
@@ -64,7 +64,22 @@ test('the six demos and two motion studies have their own links and art', () => 
   assert.ok(source.includes('src="assets/halden.webp"'))
   assert.ok(source.includes('href="./pelagic/index.html"'))
   assert.ok(source.includes('src="assets/pelagic.png"'))
-  assert.equal((source.match(/<article /g) || []).length, 8)
+  const projects = [...source.matchAll(/<article aria-label="([^"]+)"/g)].map(match => match[1])
+  assert.equal(new Set(projects).size, 10)
+  assert.deepEqual(projects.slice(0,4), ['Halden Peaks', 'Pelagic', 'Synthora', 'Ambrel Grid'])
+  const controls = [...source.matchAll(/<button aria-label="([^"]+)" type="button"><span>(\d+)<\/span>/g)]
+  assert.deepEqual(controls.map(match => match[1]), projects)
+  assert.deepEqual(controls.map(match => Number(match[2])), projects.map((_, i) => i + 1))
+  assert.ok(source.includes('id="current">01</span> / 10'))
+  for (const slug of ['synthora', 'energy-fibres']) {
+    assert.ok(source.includes('href="./' + slug + '/index.html"'))
+    const preview = 'assets/' + slug + '.webp'
+    assert.ok(source.includes('src="' + preview + '"'))
+    const image = readFileSync(resolve(__dirname, '..', preview))
+    assert.equal(image.toString('ascii', 8, 12), 'WEBP')
+    assert.ok(image.length < 300000)
+    assert.ok(readFileSync(resolve(__dirname, '..', slug, 'index.html'), 'utf8').includes('href="../"'))
+  }
 })
 
 test('shared gallery links use the published Motion Studies cover', () => {
